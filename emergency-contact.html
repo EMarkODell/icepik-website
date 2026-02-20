@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICEpik Emergency Contact Information</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #2c3e50;
+            font-size: 1.8em;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            padding-left: 10px;
+            border-left: 4px solid #3498db;
+        }
+        h3 {
+            color: #34495e;
+            font-size: 1.3em;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+        ul {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .info-box {
+            background-color: #e8f4f8;
+            border-left: 4px solid #3498db;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .warning-box {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .success-box {
+            background-color: #d4edda;
+            border-left: 4px solid #28a745;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .example {
+            background-color: #f8f9fa;
+            border: 1px solid #dee2e6;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+        }
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .button {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: #28a745;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        .button:hover {
+            background-color: #218838;
+            text-decoration: none;
+        }
+        .footer {
+            margin-top: 60px;
+            padding-top: 20px;
+            border-top: 2px solid #e9ecef;
+            color: #6c757d;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>ICEpik Emergency Contact Information</h1>
+
+        <div class="info-box">
+            <p><strong>You've been added as an emergency contact for someone using ICEpik.</strong></p>
+            <p>This page explains what ICEpik is, what you'll receive if they trigger an emergency alert, and how to manage your consent.</p>
+        </div>
+
+        <h2>What is ICEpik?</h2>
+
+        <p>ICEpik is a personal safety iOS application designed to protect users in emergency situations where they may be:</p>
+        <ul>
+            <li>Detained by law enforcement (ICE, police, etc.)</li>
+            <li>Abducted or kidnapped</li>
+            <li>Experiencing loss of freedom or movement</li>
+            <li>In any situation where they need to preserve evidence</li>
+        </ul>
+
+        <p><strong>ICE stands for:</strong></p>
+        <ul>
+            <li>In Case of Emergency</li>
+            <li>I was Captured & need Extraction</li>
+            <li>Immigration & Customs Enforcement</li>
+        </ul>
+
+        <p><strong>pik stands for:</strong></p>
+        <ul>
+            <li>People I Know</li>
+            <li>Please Inform Kin</li>
+        </ul>
+
+        <h2>How It Works</h2>
+
+        <h3>When the User Activates ICEpik:</h3>
+
+        <p>The app automatically:</p>
+        <ol>
+            <li><strong>Records Audio:</strong> Continuous audio recording in the background</li>
+            <li><strong>Records Video:</strong> Brief video clips (front or back camera)</li>
+            <li><strong>Tracks Location:</strong> GPS position with timestamps</li>
+            <li><strong>Saves Everything:</strong> All recordings stored in their iCloud Drive</li>
+            <li><strong>Alerts You:</strong> Sends you the data via text/email</li>
+        </ol>
+
+        <h2>What You Will Receive</h2>
+
+        <p>If the person who added you activates ICEpik in an emergency, you will receive:</p>
+
+        <div class="success-box">
+            <h3>📱 Text Messages (SMS/MMS)</h3>
+            <ul>
+                <li>Initial alert with their name and situation</li>
+                <li>GPS coordinates and location updates</li>
+                <li>Links to view their position on Google Maps</li>
+                <li>Audio and video file attachments (if supported by your carrier)</li>
+            </ul>
+
+            <h3>📧 Email Messages</h3>
+            <ul>
+                <li>Complete recordings (audio, video)</li>
+                <li>Location trail files (JSON, KML for Google Earth)</li>
+                <li>Clickable map links</li>
+                <li>Timestamps for all recordings</li>
+            </ul>
+
+            <h3>☁️ iCloud Drive Access (if shared)</h3>
+            <ul>
+                <li>Shared folder with all recordings</li>
+                <li>Continuously updated as new recordings are created</li>
+                <li>Can be accessed from any device with iCloud</li>
+            </ul>
+        </div>
+
+        <h2>Message Examples</h2>
+
+        <h3>Initial SMS Alert</h3>
+        <div class="example">
+[Name] - ICEpik Emergency Alert
+
+I have been taken by ICE. Locations, video snippet, and audio fragments follow. My phone may be taken but has been locked.
+
+Location: 34.1639° N, -118.0608° W
+Map: https://maps.google.com/?q=34.1639,-118.0608
+        </div>
+
+        <h3>Location Update SMS</h3>
+        <div class="example">
+[Name] - ICEpik Location Update
+
+Current position:
+34.1650° N, -118.0615° W
+Accuracy: 5 meters
+Time: 2026-02-15 14:32:15
+
+Map: https://maps.google.com/?q=34.1650,-118.0615
+        </div>
+
+        <h3>Email with Recordings</h3>
+        <div class="example">
+Subject: [Name] - ICEpik Emergency Recording
+
+Attachments:
+- audio_20260215_143215.m4a (2.3 MB)
+- video_20260215_143210.mp4 (15.8 MB)
+- location_20260215_143215.json (1 KB)
+- track.kml (5 KB)
+- map_20260215_143215.webloc
+
+[Initial message from user]
+
+Timestamp: 2026-02-15 14:32:15
+        </div>
+
+        <h2>Your Consent & Opt-Out Rights</h2>
+
+        <h3>Consent Required</h3>
+        <p>Before you receive any emergency alerts, you must <strong>explicitly consent</strong> by:</p>
+        <ul>
+            <li><strong>SMS:</strong> Reply <code>YES</code> to the invitation text message</li>
+            <li><strong>Email:</strong> Click the consent button in the invitation email</li>
+        </ul>
+
+        <div class="warning-box">
+            <p><strong>Important:</strong> You will ONLY receive alerts if you have consented. No messages will be sent without your permission.</p>
+        </div>
+
+        <h3>Opt-Out Anytime</h3>
+        <p>You can stop receiving alerts at any time by:</p>
+        <ul>
+            <li><strong>SMS:</strong> Reply <code>STOP</code> to any ICEpik message</li>
+            <li><strong>Email:</strong> Click the unsubscribe link in any email</li>
+            <li><strong>Contact:</strong> Ask the person who added you to remove you from their emergency contacts</li>
+        </ul>
+
+        <h2>What You Should Do</h2>
+
+        <h3>If You Receive an Emergency Alert:</h3>
+        <ol>
+            <li><strong>Take It Seriously:</strong> The person is in a genuine emergency</li>
+            <li><strong>Call 911:</strong> Report the situation to emergency services</li>
+            <li><strong>Provide Location:</strong> Share the GPS coordinates with dispatch</li>
+            <li><strong>Save Evidence:</strong> Keep all recordings and messages</li>
+            <li><strong>Contact Authorities:</strong> Provide recordings to police if needed</li>
+            <li><strong>Contact Family:</strong> Alert other family members or friends</li>
+            <li><strong>Monitor Updates:</strong> Check for additional location/recording messages</li>
+        </ol>
+
+        <div class="warning-box">
+            <p><strong>CRITICAL:</strong> ICEpik alerts indicate the person is in danger. Contact emergency services (911) immediately.</p>
+        </div>
+
+        <h3>Best Practices:</h3>
+        <ul>
+            <li>Keep your phone charged and reachable</li>
+            <li>Ensure you have good cellular/internet connectivity</li>
+            <li>Add the ICEpik sender number/email to your contacts</li>
+            <li>Disable message filtering that might block alerts</li>
+            <li>Test receiving a message before an actual emergency (ask the user to test)</li>
+        </ul>
+
+        <h2>Privacy & Data</h2>
+
+        <h3>What Data You Receive</h3>
+        <p>Emergency alerts contain:</p>
+        <ul>
+            <li>The user's location (GPS coordinates)</li>
+            <li>Audio recordings of their surroundings</li>
+            <li>Video recordings from their phone camera</li>
+            <li>Timestamps of all recordings</li>
+            <li>Their name and custom emergency message</li>
+        </ul>
+
+        <h3>Your Responsibilities</h3>
+        <ul>
+            <li>Keep recordings secure and confidential</li>
+            <li>Only share with law enforcement or authorities as needed</li>
+            <li>Do not distribute recordings publicly without consent</li>
+            <li>Delete recordings after the emergency is resolved (if appropriate)</li>
+        </ul>
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>How often will I receive alerts?</h3>
+        <p>Only when the person activates ICEpik in a genuine emergency. This is NOT a frequent notification system - alerts indicate serious danger.</p>
+
+        <h3>Can I test receiving messages?</h3>
+        <p>Yes! Ask the person who added you to use ICEpik's Test mode to send a sample message.</p>
+
+        <h3>Will I be charged for receiving messages?</h3>
+        <p>Standard SMS/data rates may apply depending on your mobile plan. Most plans include unlimited texting.</p>
+
+        <h3>What if I'm unavailable when an alert is sent?</h3>
+        <p>Messages will be delivered when you regain connectivity. The person should add multiple emergency contacts as backup.</p>
+
+        <h3>Can I forward alerts to others?</h3>
+        <p>Yes, you can forward messages to other family members or authorities as needed during an emergency.</p>
+
+        <h3>How do I know if an alert is real or a test?</h3>
+        <p>Test messages will be clearly labeled as "TEST". Unlabeled messages indicate a genuine emergency.</p>
+
+        <h2>Contact & Support</h2>
+
+        <p><strong>Have questions about being an emergency contact?</strong></p>
+        <p>Contact: <a href="mailto:emark@alumni.caltech.edu">emark@alumni.caltech.edu</a></p>
+
+        <p><strong>Need to change your consent status?</strong></p>
+        <ul>
+            <li>Reply STOP to any SMS</li>
+            <li>Email <a href="mailto:emark@alumni.caltech.edu">emark@alumni.caltech.edu</a></li>
+            <li>Ask the user to update your status in their app settings</li>
+        </ul>
+
+        <p><strong>Learn more about ICEpik:</strong></p>
+        <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms & Conditions</a></li>
+            <li><a href="https://github.com/EMarkODell/emark" target="_blank">GitHub Repository</a></li>
+        </ul>
+
+        <div class="footer">
+            <p><strong>Last Updated:</strong> February 15, 2026</p>
+            <p>ICEpik Personal Safety App</p>
+            <p><a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms & Conditions</a></p>
+        </div>
+    </div>
+</body>
+</html>
